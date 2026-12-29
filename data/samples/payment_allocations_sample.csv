@@ -1,0 +1,6 @@
+allocation_ref,repayment_ref,posting_loan_ref,transaction_day,posted_on,entry_kind,principal_som,fee_som,posted_amount_som,reversal_of,record_state,payment_context,tender_group,currency_code,posting_batch,terminal_region,clearing_session,collection_route,merchant_bundle,settlement_window,self_service,manual_entry,record_format,reconciliation_cycle,processor_slot,file_partition,source_system
+P42459431,I004245943,L0106148,2024-11-10,2024-11-12,PAYMENT,24857,0,24857,,BOOKED,HISTORY,1,KGS,8,5,23,2,12,0,False,False,2,33,4,15,ALLOCATION_LEDGER
+P42474631,I004247463,L0106186,2025-08-18,2025-08-18,PAYMENT,11787,0,11787,,BOOKED,HISTORY,2,KGS,5,0,31,3,14,3,False,False,7,26,29,42,ALLOCATION_LEDGER
+P42502201,I004250220,L0106255,2026-09-15,2026-09-16,PAYMENT,2413,0,2413,,BOOKED,HISTORY,0,KGS,6,7,3,0,7,4,False,False,0,19,24,13,ALLOCATION_LEDGER
+P42528631,I004252863,L0106321,2024-04-18,2024-04-18,PAYMENT,2620,0,2620,,BOOKED,HISTORY,1,KGS,7,6,33,1,4,5,False,False,1,62,24,16,ALLOCATION_LEDGER
+P42539341,I004253934,L0106348,2025-03-08,2025-03-09,PAYMENT,8632,0,8632,,BOOKED,HISTORY,2,KGS,7,2,45,1,5,3,False,False,5,9,27,24,ALLOCATION_LEDGER

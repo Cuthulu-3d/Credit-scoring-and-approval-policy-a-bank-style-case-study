@@ -1,0 +1,6 @@
+txn_ref,profile_ref,account_ref,value_day,booking_day,transaction_code,side,amount_som,relation_type,book_state,currency_code,entry_mode,merchant_class,location_code,posting_operator,stream_code,counterparty_ref,channel_group,note_type,terminal_id,auth_group,posting_hour,extract_batch,manual_flag,fee_flag,recurring_tag,source_system,row_revision
+T1370,C0000001,AC1-1,2024-08-19,2024-08-19,BILLS,DR,14892.0,OTHER,POSTED,KGS,3,7,1,0,5,G1001,3,5,6,7,16,56,False,False,True,CORE,0
+T1368,C0000001,AC1-2,2024-08-20,2024-08-22,SETTLE,CR,58638.0,ACQUIRER,POSTED,KGS,1,1,1,0,1,R1,1,1,4,7,17,56,False,False,False,CORE,0
+T1371,C0000001,AC1-2,2024-08-22,2024-08-22,TRADE_COST,DR,18144.0,OTHER,POSTED,KGS,4,10,1,0,7,G1501,4,7,7,7,8,56,False,False,False,CORE,0
+T1369,C0000001,AC1-1,2024-08-20,2024-08-23,XFER,CR,45208.0,OWN,POSTED,KGS,2,4,1,0,3,G501,2,3,5,7,17,56,False,False,False,CORE,0
+T1377,C0000001,AC1-1,2024-09-14,2024-09-15,XFER,CR,41512.0,OWN,POSTED,KGS,2,4,1,0,3,G501,2,2,5,8,11,57,False,False,True,CORE,0

@@ -1,0 +1,6 @@
+customer_ref,joined_on,age_years,work_code,home_region,branch_code,id_status,bank_account_flag,voice_opt_in,push_opt_in,app_activity_band,service_reach_band,household_size,dependents,residence_code,preferred_locale,service_tier,profile_updated_on,onboarding_batch,profile_currency,relationship_type,address_version,enrollment_campaign,email_registered,sms_registered,assisted_registration,device_family,source_system,import_batch
+C0624641,2020-07-10,55.0,PUBLIC,NARYN,B23,VERIFIED,False,True,True,88,48,3.0,2.0,OWNER,EN,NEW,2021-01-11,18,KGS,PERSONAL,2,6,False,True,False,1,CRM,72
+C0624642,2020-07-23,32.0,PENSION,OSH,B08,VERIFIED,False,True,True,3,23,3.0,1.0,OWNER,EN,STANDARD,2021-01-11,7,KGS,PERSONAL,3,5,True,True,False,1,CRM,37
+C0624643,2020-07-04,50.0,MERCHANT,BISHKEK,B13,VERIFIED,True,True,True,40,34,3.0,2.0,FAMILY,RU,PLUS,2021-01-15,1,KGS,PERSONAL,0,4,True,True,False,2,CRM,66
+C0624644,2020-07-08,20.0,PUBLIC,ISSYK-KUL,B21,VERIFIED,True,True,True,3,27,3.0,0.0,FAMILY,KG,NEW,2021-01-04,15,KGS,PERSONAL,0,4,False,True,False,3,CRM,74
+C0624645,2020-07-15,50.0,PUBLIC,TALAS,B04,VERIFIED,True,True,True,63,59,3.0,0.0,OWNER,EN,STANDARD,2021-01-15,7,KGS,PERSONAL,3,0,True,True,False,2,CRM,15

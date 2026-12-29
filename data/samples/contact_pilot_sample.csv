@@ -1,0 +1,6 @@
+opportunity_ref,contact_customer,monitored_contract,target_installment,due_on,decision_on,eval_group,channel_arm,assignment_probability,contact_cost_som,reached_flag,outcome_on_time,outcome_30plus,observed_delay_days,amount_due_som,attempt_on,outcome_available_on,approved_push,approved_call,currency_code,pilot_batch,script_family,contact_hour,queue_no,operator_pool,policy_version,file_partition,branch_program,source_system
+O4245943,C0106148,L0106148,I004245943,2024-11-18,2024-11-13,PILOT,NONE,0.3333333333,0,False,1,0,0,55257,2024-11-13,2024-12-18,True,True,KGS,8,2,12,11,5,2,41,3,OUTREACH
+O4246220,C0106155,L0106155,I004246220,2024-09-20,2024-09-15,PILOT,CALL,0.3333333333,45,False,1,0,0,21072,2024-09-15,2024-10-20,True,True,KGS,2,1,19,5,2,3,69,2,OUTREACH
+O4248223,C0106205,L0106205,I004248223,2025-07-20,2025-07-15,PILOT,CALL,0.3333333333,45,True,0,0,3,8470,2025-07-15,2025-08-19,True,True,KGS,3,3,13,11,4,4,60,0,OUTREACH
+O4252657,C0106316,L0106316,I004252657,2026-01-23,2026-01-18,PILOT,CALL,0.3333333333,45,False,1,0,0,56901,2026-01-18,2026-02-22,True,True,KGS,8,0,14,24,7,3,11,1,OUTREACH
+O4255414,C0106385,L0106385,I004255414,2023-12-18,2023-12-13,PILOT,PUSH,0.3333333333,4,True,1,0,0,18513,2023-12-13,2024-01-17,True,True,KGS,8,3,17,11,8,1,19,0,OUTREACH

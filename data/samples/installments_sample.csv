@@ -1,0 +1,6 @@
+schedule_ref,facility_ref,installment_number,revision_no,due_on,released_on,system_posted_on,principal_scheduled_som,interest_scheduled_som,total_scheduled_som,schedule_context,change_reason,posting_batch,payment_frequency_code,currency_code,schedule_type,record_state,billing_cycle_day,billing_run,autopay_hint,confirmed_on,operator_group,rounding_group,statement_month,import_batch,plan_format_version,source_system
+I031801641,L0795041,1,1,2025-01-19,2024-12-20,2024-12-20,15334,5072,20406,HISTORY,ORIG,10,3,KGS,REGULAR,ACTIVE,1,0,True,2025-01-15,0,2,2025-01-01,41,2,SERVICER
+I031804761,L0795119,1,1,2025-06-20,2025-05-20,2025-05-20,70286,25461,95747,HISTORY,ORIG,5,3,KGS,REGULAR,ACTIVE,1,0,False,2025-06-16,0,0,2025-06-01,29,1,SERVICER
+I031804801,L0795120,1,1,2023-11-19,2023-10-20,2023-10-20,24477,7325,31802,HISTORY,ORIG,8,3,KGS,REGULAR,ACTIVE,1,1,True,2023-11-15,0,2,2023-11-01,19,1,SERVICER
+I031804924,L0795123,4,1,2024-04-22,2023-12-20,2023-12-20,8459,2531,10990,HISTORY,ORIG,9,1,KGS,REGULAR,ACTIVE,1,1,False,2024-04-18,6,4,2024-04-01,13,0,SERVICER
+I031806361,L0795159,1,1,2023-11-19,2023-10-20,2023-10-20,32572,11799,44371,HISTORY,ORIG,0,0,KGS,REGULAR,ACTIVE,1,0,True,2023-11-15,3,0,2023-11-01,21,0,SERVICER
